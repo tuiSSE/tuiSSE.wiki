@@ -14,7 +14,10 @@ Willkommen beim github-Auftritt des Fachgebiets SSE der TU Ilmenau. Hier finden 
 ## Carduinodroid
 * [Landingpage](https://github.com/tuiSSE/carduinodroid-wiki/wiki)
 
-## Softwareprojekt
+## Softwareprojekte
 * [FiSSH - Windows client for SSHFS](https://github.com/tuiSSE/win-sshfs)
 * [Sighty - the Instant Answering App](https://github.com/tuiSSE/sighty)
 * [VLV.ical](https://github.com/tuiSSE/vlv.ical)
+
+## Lab Training in Embedded Systems SS2015
+* ...
