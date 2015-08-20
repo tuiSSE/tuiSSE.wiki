@@ -4,9 +4,9 @@
 Willkommen beim github-Auftritt des Fachgebiets SSE der TU Ilmenau. Hier finden Sie am Fachgebiet entstandene Vorlagen, Projekte und Ergebnisse studentischer Arbeiten.
 
 ## Vorlagen und Richtlinien
-
+* [LaTeX Vorlage für Abschlussarbeiten](https://github.com/tuiSSE/sse-thesis-template)
+* [LaTeX thesis template](https://github.com/tuiSSE/sse-thesis-template)
 * [documentguide (en)](https://github.com/tuiSSE/sse-documentguide-eng)
-* [LaTeX Vorlage für Abschlussarbeiten](https://github.com/tuiSSE/sse-template-deu)
 
 ## Laborversuch Kugelfall
 * [Kugelfall Debugger](https://github.com/tuiSSE/kugelfall-debugger)
